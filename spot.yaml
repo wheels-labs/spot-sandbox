@@ -6,7 +6,7 @@ spec:
   recipes:
     kvm:
       vms:
-        - {name: main, vm: ubuntu-26.04@v0.0.1}
+        - {name: main, vm: wheels-labs/ubuntu-26.04:v0.1.2}
     podman:
       containers:
         - name: main
