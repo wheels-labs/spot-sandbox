@@ -18,6 +18,16 @@ wheels spot destroy sandbox-00
 wheels spot start sandbox --on podman # the same as a container
 ```
 
+Its subnet is public where the VPC can have one: on a server with public subnets on, with
+`--vpc default` or a VPC made with `--public`. An Elastic IP then puts it on your home network:
+
+```bash
+wheels spot start sandbox --name demo --vpc default
+wheels spot public-ip add demo main     # and `remove` takes it back
+```
+
+Anywhere else the subnet is private, and `spot start` says so. This needs wheels v0.6.1.
+
 Give a session a name with `--name demo`. See [wheels](https://github.com/wheels-labs/wheels)
 for how to set it up.
 
