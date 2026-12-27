@@ -26,7 +26,7 @@ wheels spot start sandbox --name demo --vpc default
 wheels spot public-ip add demo main     # and `remove` takes it back
 ```
 
-Anywhere else the subnet is private, and `spot start` says so. This needs wheels v0.6.1.
+Anywhere else the subnet is private, and `spot start` says so. This needs wheels v0.7.0.
 
 Give a session a name with `--name demo`. See [wheels](https://github.com/wheels-labs/wheels)
 for how to set it up.
