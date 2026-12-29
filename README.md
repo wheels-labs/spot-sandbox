@@ -23,7 +23,7 @@ Its subnet is public where the VPC can have one: on a server with public subnets
 
 ```bash
 wheels spot start sandbox --name demo --vpc default
-wheels spot public-ip add demo main     # and `remove` takes it back
+wheels spot public-ip add demo sandbox  # and `remove` takes it back
 ```
 
 Anywhere else the subnet is private, and `spot start` says so. This needs wheels v0.7.0.
