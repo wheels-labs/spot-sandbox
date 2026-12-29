@@ -7,15 +7,15 @@ spec:
     kvm:
       network:
         subnets:
-          main: {public: true}
+          lan: {public: true}
       vms:
-        - {name: main, vm: wheels-labs/ubuntu-26.04:v0.1.2, subnet: main}
+        - {name: sandbox, vm: wheels-labs/ubuntu-26.04:v0.1.3, subnet: lan}
     podman:
       network:
         subnets:
-          main: {public: true}
+          lan: {public: true}
       containers:
-        - name: main
-          subnet: main
+        - name: sandbox
+          subnet: lan
           image: docker.io/library/ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
           command: [sleep, infinity]
